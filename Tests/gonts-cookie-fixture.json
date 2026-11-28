@@ -1,0 +1,23 @@
+[
+  {
+    "name": "demo_session",
+    "value": "synthetic-test-only",
+    "domain": "gonts.co",
+    "path": "/",
+    "secure": true,
+    "httpOnly": true,
+    "sameSite": "Lax",
+    "session": true
+  },
+  {
+    "name": "demo_preference",
+    "value": "dark",
+    "domain": "gonts.co",
+    "path": "/",
+    "secure": true,
+    "httpOnly": false,
+    "sameSite": "Lax",
+    "session": false,
+    "expirationDate": 1893456000
+  }
+]
